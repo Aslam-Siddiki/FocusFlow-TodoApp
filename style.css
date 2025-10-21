@@ -1,0 +1,202 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-family: "Roboto Condensed", sans-serif;
+    background-color:#D0E7FF;
+    color: brown;
+}
+
+#title {
+    text-align: center;
+    margin-top: 30px;
+    text-decoration: underline;
+    font-size: 20px;
+    color: brown;
+    margin: 50px;
+}
+
+.tasks {
+    height: auto;
+    width: 30rem;
+    border: 4px solid brown;
+    border-radius: 10px;
+    text-align: center;
+    margin: 0 auto;
+    padding: 25px;
+    background-color: azure;
+    margin-bottom: 50px;
+}
+
+.inp {
+    background-color: azure;
+}
+
+
+.tasks input{
+    height: 45px;
+    width: 20rem;
+    text-align: center;
+    color: black;
+    font-size: 20px;
+    font-weight: 400;
+    border: 2px solid brown;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    outline: none;
+    background-color: azure;
+}
+
+.tasks input:focus {
+    border: 3px solid brown;
+    border-color:brown;
+    box-shadow: 0 0 5px brown;
+}
+
+.tasks button {
+    width: 100px;
+    height: 40px;
+    border-radius: 8px;
+    background-color: brown;
+    color: white;
+    font-size: 20px;
+    margin: 10px;
+    border: none;
+}
+
+.tasks button:hover{
+    background-color: green;
+}
+
+.list {
+    height: auto;
+    width: 50%;
+    border: 4px solid brown;
+    border-radius: 10px;
+    text-align: center;
+    margin: 0 auto;
+    padding: 25px;
+    background-color: azure;
+    margin-bottom: 50px;
+    list-style: none;
+}
+
+ .list h2 {
+    background-color: azure;
+    text-decoration: underline;
+}
+
+.list hr {
+    margin-top: 10px;
+    margin-bottom: 20px;
+    background-color: brown;
+}
+
+#ul {
+    display: inline-block;
+}
+
+.li {
+   display: flex;
+   align-items: center;
+   gap: 20px;
+}
+
+.checkBox{
+    height: 2rem;
+    width: 2rem;
+}
+
+.textTask{
+    font-size: 2rem;
+}
+
+.mBtn {
+    height: 2rem;
+    width: 8rem;
+    border: none;
+    border-radius: 5px;
+    background-color: brown;
+    color: white;
+    font-size: 20px;
+}
+
+.delBtn {
+    height: 2rem;
+    width: 7rem;
+    border: none;
+    border-radius: 5px;
+    background-color: red;
+    color: white;
+    font-size: 20px;
+} 
+
+.success{
+    height: 15rem;
+    width: 15rem;
+    border-radius: 50%;
+    border: none;
+    background-color: brown;
+    color: aliceblue;
+    font-size: 20px;
+    font-weight: 700;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.doneDiv{
+    height: 15rem;
+    width: 15rem;
+    border-radius: 50%;
+    border: none;
+    background-color: brown;
+    color: aliceblue;
+    font-size: 20px;
+    font-weight: 700;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.remDiv {
+    height: 15rem;
+    width: 15rem;
+    border-radius: 50%;
+    border: none;
+    background-color: brown;
+    color: aliceblue;
+    font-size: 20px;
+    font-weight: 700;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.delDiv{
+    height: 15rem;
+    width: 15rem;
+    border-radius: 50%;
+    border: none;
+    background-color: red;
+    color: aliceblue;
+    font-size: 20px;
+    font-weight: 700;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.hidden {
+    display: none;
+}
+
